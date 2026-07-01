@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6a0081/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 分別善惡報應經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T01/T01n0081.xml
+    old_id: T01n0081
+hash: sha256:807478ac0c14c9c02d6919067fa892b889f7c8dca36784d7aed6e53013b272ba

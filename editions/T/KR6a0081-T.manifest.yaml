@@ -1,0 +1,50 @@
+canonical_identifier: bkk:krp/KR6a0081/T/v1
+canonical_location: https://kanripo.org/bkk/KR6a0081/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 分別善惡報應經
+  identifiers:
+    krp: KR6a0081
+    cbeta: T01n0081
+    cbeta_old_id: T01n0081
+    authorityid: CA0001018
+    json_key: T0081
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T01/T01n0081.xml
+    old_id: T01n0081
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6a0081_000-T.yaml, hash: 'sha256:807478ac0c14c9c02d6919067fa892b889f7c8dca36784d7aed6e53013b272ba'}
+  - {seq: 1, filename: KR6a0081_001-T.yaml, hash: 'sha256:8d79476af8d1bb77a0bbfa9369ce8b18c0799d3551b1a6ab833af0096e428d6d'}
+  - {seq: 2, filename: KR6a0081_002-T.yaml, hash: 'sha256:4b134872f3239457226d26ad2146cb6d41d407317b8c57b7c600630242b413d1'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6a0081_000-T.markers.yaml, hash: 'sha256:41fbe3c6b44cb8ab21315e24f52657257129cb5e7cc70c5cf13bf83a666aecb5'}
+  - {seq: 1, role: markers, filename: assets/KR6a0081_001-T.markers.yaml, hash: 'sha256:db879ffda5f948670ee1777a1194dfbbb2c25797792c0cf7222c072763609ded'}
+  - {seq: 2, role: markers, filename: assets/KR6a0081_002-T.markers.yaml, hash: 'sha256:92d218d1b5b52403ac5eaf92f1c211c477c5284944acc392afe6b7ab95c2db31'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6a0081_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 4635
+  label: 分別善惡報應經卷上
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6a0081_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 3777
+  label: 分別善惡報應經卷下
+  type: juan
+  level: 1
+hash: sha256:4149e7b26815c9da6e1b50838d571e05c207fcb663163cc9b3e67edd855247c5
