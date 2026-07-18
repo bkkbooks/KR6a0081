@@ -23,7 +23,7 @@ assets:
   - {seq: 1, filename: KR6a0081_001-T.yaml, hash: 'sha256:8d79476af8d1bb77a0bbfa9369ce8b18c0799d3551b1a6ab833af0096e428d6d'}
   - {seq: 2, filename: KR6a0081_002-T.yaml, hash: 'sha256:4b134872f3239457226d26ad2146cb6d41d407317b8c57b7c600630242b413d1'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6a0081_000-T.markers.yaml, hash: 'sha256:41fbe3c6b44cb8ab21315e24f52657257129cb5e7cc70c5cf13bf83a666aecb5'}
+  - {seq: 0, role: markers, filename: assets/KR6a0081_000-T.markers.yaml, hash: 'sha256:e2fcac3a5731c3c39a034f9da56dc652b3ef28a04b889479124c2a66eb2c5245'}
   - {seq: 1, role: markers, filename: assets/KR6a0081_001-T.markers.yaml, hash: 'sha256:db879ffda5f948670ee1777a1194dfbbb2c25797792c0cf7222c072763609ded'}
   - {seq: 2, role: markers, filename: assets/KR6a0081_002-T.markers.yaml, hash: 'sha256:92d218d1b5b52403ac5eaf92f1c211c477c5284944acc392afe6b7ab95c2db31'}
 table_of_contents:
@@ -47,4 +47,4 @@ table_of_contents:
   label: 分別善惡報應經卷下
   type: juan
   level: 1
-hash: sha256:4149e7b26815c9da6e1b50838d571e05c207fcb663163cc9b3e67edd855247c5
+hash: sha256:8fb81be408096089f0fff9d6feed00873fca04245738f22fc190db3d3895d16d

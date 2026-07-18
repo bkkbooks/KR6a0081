@@ -34,7 +34,7 @@ assets:
   - {seq: 1, filename: KR6a0081_001.yaml, hash: 'sha256:9229854636f3b85f1cfb68b94f220409559d255b6807c89664174956bdf4dae2'}
   - {seq: 2, filename: KR6a0081_002.yaml, hash: 'sha256:66efdb428dd92bb644332b5ed36971cb811340732c87af03866f02dc064adeae'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6a0081_000.markers.yaml, hash: 'sha256:91e8c0340465abf6ca8d8c6e6899b23f370584c264ba0144003d8ac2012efac8'}
+  - {seq: 0, role: markers, filename: assets/KR6a0081_000.markers.yaml, hash: 'sha256:ccfa90ebaf28f04f759ce71acb404d0d35a4214ffa3a7de0b86342f482d8b436'}
   - {seq: 1, role: markers, filename: assets/KR6a0081_001.markers.yaml, hash: 'sha256:9a835f357808402bf7a2878a9517d08c954b9c23f670b4f1ef3acbc330a5c74d'}
   - {seq: 2, role: markers, filename: assets/KR6a0081_002.markers.yaml, hash: 'sha256:b8034d79564c719ae88cbd3e38de70fba20a76da50e0010505af3e8baaf37ff3'}
 table_of_contents:
@@ -58,7 +58,7 @@ table_of_contents:
   label: 分別善惡報應經卷下
   type: juan
   level: 1
-hash: sha256:a9a5686b42f1297bb17c96750820f2240a43d55ec6a09e4946b22c0848ab90d8
+hash: sha256:2d0dec0cad46ae4cb2925bf12d41a8d7a2c441bb7bdf86635ea5470eddb8d20a
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
